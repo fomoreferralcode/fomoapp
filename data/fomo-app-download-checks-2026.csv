@@ -1,0 +1,4 @@
+store,listing_name,seller,package,minimum_version,verdict,source,checked
+App Store,"fomo - never miss out",FOMO Labs Inc.,id6741115427,iOS 16.4 or later,Verified,Apple iTunes Lookup API,2026-12-06
+Google Play,fomo,FOMO Labs Inc.,family.fomo.app,Android 9 or later,Verified,Google Play Store listing,2026-12-06
+Web app,fomo.family,FOMO Labs Inc.,n/a (web app),Any modern browser,Verified,fomo.family,2026-12-06

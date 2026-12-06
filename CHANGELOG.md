@@ -1,0 +1,14 @@
+# Changelog - fomoreferralcode/fomoapp
+
+## 6 December 2026 - Wave-1 (first push)
+
+- Hub `/` (Fomo App: Download, Sign Up With Referral Code CODE10, and Trade) + 4 spokes: `/fomo-app-download/`, `/how-to-use-the-fomo-app/`, `/how-to-trade-on-fomo/`, `/fomo-app-apk/`.
+- App-first, invite-first order on every money page: open fomo.family/r/CODE10 first, then download, then sign up. The referral box inside the app is covered as a section in `/how-to-use-the-fomo-app/` (iOS, Android, web; fee line; four reasons a code fails), not as a page of its own.
+- `/fomo-app-referral-code/` is NOT built here: that phrase belongs to the CODE10 hub (how-to-enter + which-code pages, already live) per research adjudication §4.3. The APK spoke is a debunk, not an app-referral-code page.
+- Adjudications applied (§4.3): app-download and how-to-trade belong to this repo, so the CODE10 hub plan drops Wave-3 W3-8 (app-download) and W3-1 (how-to-trade). Clans belongs to the fomofamily repo, so the hub plan drops W3-7 (clans). The trade link in the fomofamily repo's clans page still needs retargeting to this repo's `/how-to-trade-on-fomo/` (follow-up push to fomofamily, after this repo is live).
+- Open data: fee schedule CSV (same file as the CODE10 hub, byte for byte, md5 74514eebb90fa0e73d020f852e111283), app facts JSON (source + check date per fact), quick answers JSON, download checks CSV (no APK rows), and the `scripts/fomo_app_check.py` checker (fee calculator, $200 check, facts validation, download-checks validation, outbound-link liveness, invite-link counts, claims audit).
+- QR invite bridge on the hub code card (inline SVG, generated with segno, version 3-Q, opens fomo.family/r/CODE10).
+- Meta: robots.txt, sitemap.xml (5 URLs, lastmod 2026-12-06), llms.txt, feed.xml (5 items), 404.html.
+- All facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, 15453645, 15170883, 15171239, the Apple iTunes Lookup API (App Store 4.8, 28,968 ratings, version 1.108.4, iOS 16.4+), the Google Play listing (4.6, 9.49K reviews, updated 30 November 2026, package family.fomo.app), and fomo.family/affiliates ($16.3M+ in referral fees paid to date).
+- Honest hedges kept in the content: the $190-$211 zone is unanswered by the Help Center (three $200 outcomes stated); the minimum Android version is not shown on the Google Play web listing fetched 6 December 2026 (Android 9 or later is the minimum recorded in the research notes, with the hedge in the facts JSON and the download page); the perps launch date (11 June 2026) and the 299-market count were NOT verified from the Help Center and are not used anywhere; tab labels are given with the check date because labels change between app versions.
+- No screenshots in Wave-1. No og-image and no GSC verification file (both need a browser upload or the user's own GSC step later).
