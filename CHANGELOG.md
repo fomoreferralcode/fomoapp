@@ -1,5 +1,16 @@
 # Changelog - fomoreferralcode/fomoapp
 
+## 7 December 2026 - Wave-2: six new pages
+
+- New page `/fomo-app-for-beginners/`: install, sign-up with Apple ID or Google, two wallets, no seed phrase, keys exportable (Help Center 15170883).
+- New page `/fomo-app-review/`: factual overview - features, fees, store ratings (App Store 4.8, Google Play 4.6, version 1.108.4). No cons section and no when-the-code-loses angle, per the affiliate rule.
+- New page `/fomo-app-vs-web/`: web deposit is crypto-only; Apple Pay and card deposits live in the mobile app (Help Center 14430450).
+- New page `/fomo-app-for-iphone/`: App Store, iOS 16.4 or later, version 1.108.4.
+- New page `/fomo-app-download-for-android/`: Google Play, package family.fomo.app, version 1.108.4, 1M+ downloads. Links to the APK page instead of repeating it.
+- New page `/fomo-app-for-pc/`: no desktop app exists (fomo.family links only App Store and Google Play; no desktop article in the Help Center). The page points to the web app in a browser.
+- Index links all six new pages (cards, footer, ItemList positions 5 to 10); sitemap 7 to 13 URLs, feed 7 to 13 items, llms.txt and README updated.
+- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; JSON-LD 9-node graph parses on all 6 pages; `scripts/fomo_app_check.py check-all` PASS (21 fee rows); duplication sweep 0 new sentences over 80 characters.
+
 ## 6 December 2026 - Fase 5 (C-2 + E-1 + E-2 + E-3 + C-3)
 
 - C-2 JSON-LD: all 6 spokes gain the WebSite and Dataset nodes copied verbatim from the app index, so every app page now carries the 9-node graph (the index keeps ItemList instead of BreadcrumbList, as before). Dataset rule decided in this batch and applied identically in all three repos: the Dataset node stays on every content page, because it describes the open fee data each page cites, not only the index.

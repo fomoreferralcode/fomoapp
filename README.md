@@ -40,13 +40,19 @@ Join: https://fomo.family/r/CODE10
 
 | Page | What it answers |
 |---|---|
-| [Fomo App: Download, Sign Up, and Trade](https://fomoreferralcode.github.io/fomoapp/) | The app, the store numbers, the fee check, the six guides |
+| [Fomo App: Download, Sign Up, and Trade](https://fomoreferralcode.github.io/fomoapp/) | The app, the store numbers, the fee check, the twelve guides |
 | [Fomo App Download](https://fomoreferralcode.github.io/fomoapp/fomo-app-download/) | Invite link first, then iPhone, Android, and web, with a download check table |
 | [How to Use the Fomo App](https://fomoreferralcode.github.io/fomoapp/how-to-use-the-fomo-app/) | Seven steps to the first trade, the referral box, the five bottom tabs, the two mistakes |
 | [How to Trade on Fomo](https://fomoreferralcode.github.io/fomoapp/how-to-trade-on-fomo/) | First buy and sell, Quick Trades, slippage, the fee table for the first trade |
 | [Fomo X Cashtag Trading](https://fomoreferralcode.github.io/fomoapp/fomo-x-cashtag-trading/) | Since 10 November 2026, a Solana token cashtag on X opens a Trade on fomo button |
 | [Fomo Supported Chains](https://fomoreferralcode.github.io/fomoapp/fomo-supported-chains/) | All 8 chains from one account and one cash balance, deposit asset per chain |
 | [Fomo App APK](https://fomoreferralcode.github.io/fomoapp/fomo-app-apk/) | No official APK, the three wrong apps, the package check, the sideload risk |
+| [Fomo App for Beginners](https://fomoreferralcode.github.io/fomoapp/fomo-app-for-beginners/) | Install from the official store, sign up with Apple ID or Google, and make a first trade with the code in place. |
+| [Fomo App Review](https://fomoreferralcode.github.io/fomoapp/fomo-app-review/) | Features, fees, and store ratings from the live listings, with the sources named. |
+| [Fomo App vs Web](https://fomoreferralcode.github.io/fomoapp/fomo-app-vs-web/) | The web app takes crypto deposits only. Apple Pay and card deposits live in the mobile app. |
+| [Fomo App for iPhone](https://fomoreferralcode.github.io/fomoapp/fomo-app-for-iphone/) | App Store install, iOS 16.4 or later, version 1.108.4, and the sign-up steps with CODE10. |
+| [Fomo App Download for Android](https://fomoreferralcode.github.io/fomoapp/fomo-app-download-for-android/) | Google Play install, package family.fomo.app, version 1.108.4, and the sign-up steps with CODE10. |
+| [Fomo App for PC](https://fomoreferralcode.github.io/fomoapp/fomo-app-for-pc/) | There is no desktop app. On a PC, use the web app in a browser, with crypto deposits only. |
 
 ## The fee check
 
