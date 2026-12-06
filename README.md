@@ -33,15 +33,19 @@ Join: https://fomo.family/r/CODE10
 - **Can a code be changed?** No. A referrer that is already recorded cannot be removed or changed to a different one (Help Center article 15171268).
 - **Does the code work on perps?** No referral discount on perps has been verified. Perps taker fees are about 0.095% per leg.
 - **Does Fomo have copy trading?** No. Fomo has a feed, a leaderboard, and clans, and you can follow traders. Copying trades is not a Fomo feature.
+- **How many chains does Fomo support?** Eight: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, and Elysium. One account, one cash balance, no bridging.
+- **Can I trade a Solana token from an X cashtag?** Yes, since 10 November 2026. Tap the cashtag, then Trade on fomo. Which countries and devices get the button has not been published.
 
 ## Pages
 
 | Page | What it answers |
 |---|---|
-| [Fomo App: Download, Sign Up, and Trade](https://fomoreferralcode.github.io/fomoapp/) | The app, the store numbers, the fee check, the four guides |
+| [Fomo App: Download, Sign Up, and Trade](https://fomoreferralcode.github.io/fomoapp/) | The app, the store numbers, the fee check, the six guides |
 | [Fomo App Download](https://fomoreferralcode.github.io/fomoapp/fomo-app-download/) | Invite link first, then iPhone, Android, and web, with a download check table |
 | [How to Use the Fomo App](https://fomoreferralcode.github.io/fomoapp/how-to-use-the-fomo-app/) | Seven steps to the first trade, the referral box, the five bottom tabs, the two mistakes |
 | [How to Trade on Fomo](https://fomoreferralcode.github.io/fomoapp/how-to-trade-on-fomo/) | First buy and sell, Quick Trades, slippage, the fee table for the first trade |
+| [Fomo X Cashtag Trading](https://fomoreferralcode.github.io/fomoapp/fomo-x-cashtag-trading/) | Since 10 November 2026, a Solana token cashtag on X opens a Trade on fomo button |
+| [Fomo Supported Chains](https://fomoreferralcode.github.io/fomoapp/fomo-supported-chains/) | All 8 chains from one account and one cash balance, deposit asset per chain |
 | [Fomo App APK](https://fomoreferralcode.github.io/fomoapp/fomo-app-apk/) | No official APK, the three wrong apps, the package check, the sideload risk |
 
 ## The fee check

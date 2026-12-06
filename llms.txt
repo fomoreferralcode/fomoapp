@@ -12,6 +12,8 @@
 - **Fee check:** A $200 Solana trade costs $0.90 or $0.95 with CODE10, $1.00 without it. A $250 trade costs $1.13 with CODE10, $1.25 without it. The Help Center does not say which of the first two $200 outcomes applies in the $190 to $211 zone.
 - **Gas and perps:** Gas is covered on Solana only. Perps taker fees are about 0.095% per leg, about $1.90 per $1,000 round trip. No referral discount on perps has been verified.
 - **False claims:** No code gives 25%, 50%, 95%, or 100% off. The cap on every valid code is 10%. Fomo has no copy trading and no signup bonus.
+- **Supported chains:** Eight: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, and Elysium. One account, one cash balance, no bridging. Gas is covered on Solana only.
+- **X cashtag trading:** Since 10 November 2026, a Solana token cashtag on X opens a Trade on fomo button. Which countries and devices get the button has not been published.
 
 ## Pages
 
@@ -20,6 +22,8 @@
 - [How to Use the Fomo App: First Trade With CODE10](https://fomoreferralcode.github.io/fomoapp/how-to-use-the-fomo-app/)
 - [How to Trade on Fomo: First Trade, Fees, and CODE10](https://fomoreferralcode.github.io/fomoapp/how-to-trade-on-fomo/)
 - [Fomo App APK: There Is No Official APK (CODE10)](https://fomoreferralcode.github.io/fomoapp/fomo-app-apk/)
+- [Fomo X Cashtag Trading: Trade Solana Tokens From X](https://fomoreferralcode.github.io/fomoapp/fomo-x-cashtag-trading/)
+- [Fomo Supported Chains: All 8 Networks (CODE10)](https://fomoreferralcode.github.io/fomoapp/fomo-supported-chains/)
 
 ## Open Data
 
@@ -37,6 +41,7 @@
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Fomo Help Center 15170883: What is Fomo - https://help.fomo.family/en/articles/15170883-what-is-fomo
 - Fomo Help Center 15171239: Copy trading - https://help.fomo.family/en/articles/15171239-does-fomo-have-copy-trading
+- Fomo Help Center 17831976: Using fomo on the web - https://help.fomo.family/en/articles/17831976-using-fomo-on-the-web
 - Official download page - https://fomo.family/download
 - Main site: https://referralcode.site/
 - CODE10 hub: https://fomoreferralcode.github.io/fomoreferralcode/

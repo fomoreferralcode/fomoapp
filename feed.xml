@@ -5,7 +5,7 @@
     <link>https://fomoreferralcode.github.io/fomoapp/</link>
     <description>The Fomo app is the social crypto trading app from FOMO Labs Inc. Download from the App Store or Google Play, sign up with CODE10 for 10% off spot fees (0.50% to 0.45%), and trade. No official APK. Checked 6 December 2026.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:44:00 GMT</lastBuildDate>
     <item>
       <title>Fomo App: Download, Sign Up With Referral Code CODE10, and Trade</title>
       <link>https://fomoreferralcode.github.io/fomoapp/</link>
@@ -40,6 +40,20 @@
       <guid>https://fomoreferralcode.github.io/fomoapp/fomo-app-apk/</guid>
       <pubDate>Sat, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>There is no official Fomo APK. The files on APK sites are different apps, and sideloading a self-custody wallet app is risky. The only official Android install is Google Play.</description>
+    </item>
+    <item>
+      <title>Fomo X Cashtag Trading: Trade Solana Tokens From X</title>
+      <link>https://fomoreferralcode.github.io/fomoapp/fomo-x-cashtag-trading/</link>
+      <guid>https://fomoreferralcode.github.io/fomoapp/fomo-x-cashtag-trading/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:44:00 GMT</pubDate>
+      <description>Since 10 November 2026, a Solana token cashtag on X opens a Trade on fomo button. Tap the cashtag, check the price, and trade from your own wallet.</description>
+    </item>
+    <item>
+      <title>Fomo Supported Chains: All 8 Networks (CODE10)</title>
+      <link>https://fomoreferralcode.github.io/fomoapp/fomo-supported-chains/</link>
+      <guid>https://fomoreferralcode.github.io/fomoapp/fomo-supported-chains/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:44:00 GMT</pubDate>
+      <description>Fomo trades on 8 chains: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, and Elysium. One account, one cash balance, no bridging.</description>
     </item>
   </channel>
 </rss>

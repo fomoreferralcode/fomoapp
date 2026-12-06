@@ -1,5 +1,10 @@
 # Changelog - fomoreferralcode/fomoapp
 
+## 6 December 2026 - B2-3: two new pages (X cashtag trading, supported chains)
+
+- New page `/fomo-x-cashtag-trading/`: since 10 November 2026, a Solana token cashtag on X opens a Trade on fomo button (Help Center 17831976, Fomo and Solana announcements 10 November 2026). Steps: tap cashtag, read the price screen, tap Trade on fomo, buy from your cash balance. What has not been published is stated plainly: which countries and devices the Fomo route covers, and how a cashtag shared by several tokens is resolved. The X referral trap is covered: an account created from an X token link gets a referral recorded at signup, so CODE10 must be in place first (Help Center 15171268).
+- New page `/fomo-supported-chains/`: all 8 chains from Help Center 14436558 (updated 9 November 2026), one account and one cash balance, deposit asset per chain (USDC except USDG on Robinhood Chain), gas covered on Solana only. Corrects the live "6 chains" count on fomoapp.io, "7 chains" on fomo-trading.com, and "4 chains" in one copyfomo.com table, as facts only, checked 6 December 2026. Index links both new pages; both are in sitemap.xml, llms.txt, feed.xml, and README.md.
+
 ## 6 December 2026 - D2 trust + consistency (copy error, footer touch, unsourced claims, ghost promise, code-card dialect)
 
 - Copy failure is no longer silent: when clipboard.writeText and the execCommand fallback both fail, the code card shows "Copy failed, select the code manually" (all 5 pages).
