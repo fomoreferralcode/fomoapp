@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="/fomoapp/assets/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="/fomoapp/"><span class="brand-mark">FA</span> Fomo App Guide (CODE10)</a>
@@ -23,11 +24,20 @@
         <a href="/fomoapp/how-to-trade-on-fomo/">How to trade</a>
         <a href="/fomoapp/fomo-app-apk/">APK</a>
       </nav>
+      <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">Menu</button>
       <a class="nav-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="wrap">
+        <a href="/fomoapp/fomo-app-download/">Download</a>
+        <a href="/fomoapp/how-to-use-the-fomo-app/">How to use</a>
+        <a href="/fomoapp/how-to-trade-on-fomo/">How to trade</a>
+        <a href="/fomoapp/fomo-app-apk/">APK</a>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
+  <main id="main" class="wrap">
     <section class="hero">
       <h1>That page does not exist (404)</h1>
       <p class="lede">The Fomo App guide has five pages. The page you asked for is not one of them. Start from the guide home page, or go straight to the code.</p>
@@ -73,5 +83,27 @@
       </div>
     </div>
   </footer>
+  <script>
+  (function () {
+    var menuBtn = document.querySelector('.nav-menu-btn');
+    var mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', function () {
+        var open = mobileNav.hasAttribute('hidden');
+        if (open) { mobileNav.removeAttribute('hidden'); } else { mobileNav.setAttribute('hidden', ''); }
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mobileNav.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { mobileNav.setAttribute('hidden', ''); menuBtn.setAttribute('aria-expanded', 'false'); });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !mobileNav.hasAttribute('hidden')) { mobileNav.setAttribute('hidden', ''); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.focus(); }
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 1024 && !mobileNav.hasAttribute('hidden')) { mobileNav.setAttribute('hidden', ''); menuBtn.setAttribute('aria-expanded', 'false'); }
+      });
+    }
+  })();
+  </script>
 </body>
 </html>
