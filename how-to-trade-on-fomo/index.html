@@ -131,7 +131,7 @@
         <div class="hero-side">
           <aside class="code-card" aria-label="Referral code CODE10">
             <p class="code-card-label">Start with CODE10</p>
-            <p class="code-sub">10% off spot fees · 0.50% → 0.45% per trade · Solana gas covered by Fomo</p>
+            <p class="code-sub">10% off spot fees · <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade · Solana gas covered by Fomo</p>
             <div class="code-row">
               <input class="code-input" type="text" value="CODE10" size="6" readonly aria-label="Referral code">
               <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
@@ -204,17 +204,17 @@
 
     <section class="section" id="gas">
       <div class="section-head"><h2>Gas: Solana is covered, the rest is not</h2></div>
-      <p>On Solana, Fomo covers the network gas, priority fees, and token rent, so you do not pay them separately. On the other seven networks (Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium), network fees are paid by you on top of the 0.50% Fomo fee. The fee table above is the Fomo fee only. A full gas guide is planned for the CODE10 hub.</p>
+      <p>On Solana, Fomo covers the network gas, priority fees, and token rent, so you do not pay them separately. On the other seven networks (Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium), network fees are paid by you on top of the 0.50% Fomo fee. The fee table above is the Fomo fee only.</p>
     </section>
 
     <section class="section" id="perps">
       <div class="section-head"><h2>Perps: a different fee, no code discount</h2></div>
-      <p>Perps are a separate product inside the app and on the web. The taker fee is about 0.095% per leg, about $1.90 per $1,000 round trip: 0.05% to Fomo and 0.045% to Hyperliquid. No referral discount on perps has been verified, and the spot code does not change perps pricing. The minimum transfer into your perps cash balance is 5 USDC, the minimum transfer out is 2 USDC, and the minimum position size is 15 USDC notional. Perps are not available to U.S. Persons. A full perps guide is planned for the CODE10 hub.</p>
+      <p>Perps are a separate product inside the app and on the web. The taker fee is about 0.095% per leg, about $1.90 per $1,000 round trip: 0.05% to Fomo and 0.045% to Hyperliquid. No referral discount on perps has been verified, and the spot code does not change perps pricing. The minimum transfer into your perps cash balance is 5 USDC, the minimum transfer out is 2 USDC, and the minimum position size is 15 USDC notional. Perps are not available to U.S. Persons.</p>
     </section>
 
     <section class="section" id="paper">
       <div class="section-head"><h2>No paper trading</h2></div>
-      <p>Fomo has no paper trading and no demo mode. There is no way to practice with fake money inside the app. The closest substitute is a watchlist: add tokens you would buy, watch their prices for a week, and write down what you would have done. Then start with a small real trade, and read the fee line before you confirm. A full paper-trading debunk is planned for the CODE10 hub.</p>
+      <p>Fomo has no paper trading and no demo mode. There is no way to practice with fake money inside the app. The closest substitute is a watchlist: add tokens you would buy, watch their prices for a week, and write down what you would have done. Then start with a small real trade, and read the fee line before you confirm.</p>
     </section>
 
     <section class="section section--tight" id="faq">
@@ -311,14 +311,17 @@
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
         var done = function () { btn.textContent = 'Copied'; var s = btn.parentNode.querySelector('.copy-status'); if (s) { s.textContent = text + ' copied to clipboard'; } setTimeout(function () { btn.textContent = 'Copy ' + text; if (s) { s.textContent = ''; } }, 2000); };
+        var fail = function () { var s = btn.parentNode.querySelector('.copy-status'); if (s) { s.textContent = 'Copy failed, select the code manually'; } setTimeout(function () { if (s) { s.textContent = ''; } }, 4000); };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
         function fallback() {
           var t = document.createElement('textarea');
           t.value = text; document.body.appendChild(t); t.select();
-          try { document.execCommand('copy'); done(); } catch (e) { /* clipboard unavailable */ }
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
           document.body.removeChild(t);
+          if (ok) { done(); } else { fail(); }
         }
       });
     });

@@ -131,7 +131,7 @@
         <div class="hero-side">
           <aside class="code-card" aria-label="Referral code CODE10">
             <p class="code-card-label">Start with CODE10</p>
-            <p class="code-sub">10% off spot fees · 0.50% → 0.45% per trade · Solana gas covered by Fomo</p>
+            <p class="code-sub">10% off spot fees · <span class="strike">0.50%</span> &rarr; <strong>0.45%</strong> per trade · Solana gas covered by Fomo</p>
             <div class="code-row">
               <input class="code-input" type="text" value="CODE10" size="6" readonly aria-label="Referral code">
               <button class="btn btn-ghost" type="button" data-copy="CODE10">Copy CODE10</button>
@@ -280,14 +280,17 @@
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
         var done = function () { btn.textContent = 'Copied'; var s = btn.parentNode.querySelector('.copy-status'); if (s) { s.textContent = text + ' copied to clipboard'; } setTimeout(function () { btn.textContent = 'Copy ' + text; if (s) { s.textContent = ''; } }, 2000); };
+        var fail = function () { var s = btn.parentNode.querySelector('.copy-status'); if (s) { s.textContent = 'Copy failed, select the code manually'; } setTimeout(function () { if (s) { s.textContent = ''; } }, 4000); };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done, function () { fallback(); });
         } else { fallback(); }
         function fallback() {
           var t = document.createElement('textarea');
           t.value = text; document.body.appendChild(t); t.select();
-          try { document.execCommand('copy'); done(); } catch (e) { /* clipboard unavailable */ }
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
           document.body.removeChild(t);
+          if (ok) { done(); } else { fail(); }
         }
       });
     });

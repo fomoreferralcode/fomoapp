@@ -87,7 +87,7 @@ strong { font-weight: 700; }
   white-space: nowrap;
 }
 
-/* Nav */
+/* Nav: blur keeps nav text readable over page content while the bar is sticky. */
 .nav { border-bottom: 1px solid var(--border-soft); position: sticky; top: 0; background: rgba(9, 9, 11, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); z-index: 40; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 4rem; }
 .brand { display: flex; align-items: center; gap: 0.5rem; font-weight: 800; color: var(--text); font-size: 0.95rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -307,7 +307,7 @@ html.js .faq-item[data-open="true"] .faq-panel { display: block; }
 .footer h3 { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.75rem; }
 .footer ul { list-style: none; padding: 0; margin: 0; }
 .footer li { margin-bottom: 0.375rem; }
-.footer a { color: var(--muted); font-size: 0.925rem; padding: 0.375rem 0; }
+.footer a { color: var(--muted); font-size: 0.925rem; padding: 0.625rem 0; }
 .footer a:hover { color: var(--accent-bright); }
 .footer-base { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: 0.875rem; color: var(--muted); }
 .footer-base p { margin-bottom: 0.5rem; }

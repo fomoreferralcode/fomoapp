@@ -1,6 +1,14 @@
 # Changelog - fomoreferralcode/fomoapp
 
-## 6 December 2026 - Fase A (fee and template fixes, staging, not pushed yet)
+## 6 December 2026 - D2 trust + consistency (copy error, footer touch, unsourced claims, ghost promise, code-card dialect)
+
+- Copy failure is no longer silent: when clipboard.writeText and the execCommand fallback both fail, the code card shows "Copy failed, select the code manually" (all 5 pages).
+- Footer links now have 0.625rem vertical padding (about 40px touch target). Nav blur keeps a one-line purpose comment in styles.css.
+- Removed the unsourced "you can start trading in under a minute" claim from the index and the how-to-use page; the how-to-use signup paragraph now only states Help Center facts (Apple ID / Google sign-in, two wallets, no seed phrase). The "no lengthy verification" claim in the same paragraph is gone with it.
+- Ghost promises removed: the how-to-trade paper-trading section no longer says a full paper-trading debunk is planned for the CODE10 hub, and the same "planned for the CODE10 hub" promise is removed from the perps section, the gas paragraph, and the age-gate paragraph on the download page. None of those hub pages exists yet.
+- Code-card dialect unified to the family style: struck-through 0.50% and bold 0.45% (all 5 pages).
+
+## 6 December 2026 - Fase A (fee and template fixes, live as 84d857f8)
 
 - A-1 fixed: the $75 fee was $1.50 in the fee tables and README; the correct fee is $0.95 (band $47.50 to $189.99, fixed $0.95). The $190 row now lists both honest outcomes, $0.95 floor or $0.86 rate, with the note that the Help Center gives two answers at exactly $190. The $250 referrer share in the fee CSV is now 0.28125, and two $190 fee-line-check rows were added to the CSV.
 - Referral narrative aligned with Help Center 15171268: the mobile app asks for a code at login, the web app applies an invite-link code on its own after login, and a code can only be applied until the first trade. The download page no longer says the code is gone when you sign up without one: in-app support can attach it until the first trade.
