@@ -1,5 +1,14 @@
 # Changelog - fomoreferralcode/fomoapp
 
+## 6 December 2026 - Fase 5 (C-2 + E-1 + E-2 + E-3 + C-3)
+
+- C-2 JSON-LD: all 6 spokes gain the WebSite and Dataset nodes copied verbatim from the app index, so every app page now carries the 9-node graph (the index keeps ItemList instead of BreadcrumbList, as before). Dataset rule decided in this batch and applied identically in all three repos: the Dataset node stays on every content page, because it describes the open fee data each page cites, not only the index.
+- E-1 mesh: the APK page now links to the hub fake-websites page, the download page now links to the hub sign-up page, and the how-to-use page now links to the hub how-to-enter page. Every app spoke now links to at least one sibling-repo page in its body (APK 0 to 1, download 0 to 1, how-to-use 0 to 1).
+- E-2 de-duplication: sentences rewritten from the in-app and download angle, all fee numbers unchanged and re-checked against the fee CSV. Identical sentences over 80 characters fall from 7 to 0 against the hub and from 7 to 0 against the family repo, on all pages and on the index pages.
+- E-3 hero differentiation: the app index now puts the fee-check table directly after the hero, before the quick-answers section, as a secondary hero. Swap test: swapping the app index and how-to-use H1s reads wrong in both directions.
+- C-3 hygiene: the app index title is cut from 64 to 42 characters, "Fomo App: Download and Sign Up With CODE10" (title, og:title, twitter:title, JSON-LD name, and H1 all updated). The self-canonical is removed from 404.html in all three repos (a noindex page gains nothing from a self-canonical, and a canonical to home would send a wrong duplicate signal); the 404 home link text follows the new title. The midnight dateModified stamps on all 7 touched pages are set to the real edit time 2026-12-06T17:13:04Z; untouched pages keep their stamps. Feed: the five old items said "Sat, 06 Dec 2026" although 6 December 2026 is a Sunday, corrected to "Sun", and lastBuildDate is updated.
+- Verification: 0 em dashes, 0 emoji, 0 banned phrases in staging; JSON-LD parses on all 7 pages with the 9-node graph; `scripts/fomo_app_check.py check-all` PASS (21 fee rows).
+
 ## 6 December 2026 - B2-3: two new pages (X cashtag trading, supported chains)
 
 - New page `/fomo-x-cashtag-trading/`: since 10 November 2026, a Solana token cashtag on X opens a Trade on fomo button (Help Center 17831976, Fomo and Solana announcements 10 November 2026). Steps: tap cashtag, read the price screen, tap Trade on fomo, buy from your cash balance. What has not been published is stated plainly: which countries and devices the Fomo route covers, and how a cashtag shared by several tokens is resolved. The X referral trap is covered: an account created from an X token link gets a referral recorded at signup, so CODE10 must be in place first (Help Center 15171268).
