@@ -20,6 +20,7 @@ Join: https://fomo.family/r/CODE10
 - [Open data](#open-data)
 - [What this guide is not](#what-this-guide-is-not)
 - [Sources](#sources)
+- [License](#license)
 - [Changelog](#changelog)
 
 ## Quick answers
@@ -51,13 +52,13 @@ CODE10 cuts the percentage rate by 10%, from 0.50% to 0.45%. The fixed small-tra
 |---|---:|---:|
 | $5 | $0.10 | $0.10 |
 | $25 | $0.50 | $0.50 |
-| $75 | $1.50 | $1.50 |
-| $190 | $0.95 | $0.95 |
+| $75 | $0.95 | $0.95 |
+| $190 | $0.95 | $0.95 or $0.86 |
 | $200 | $1.00 | $0.90 or $0.95 |
 | $250 | $1.25 | $1.13 |
 | $1,000 | $5.00 | $4.50 |
 
-A $200 Solana trade has three outcomes: $0.90 with the code and the percentage rate, $0.95 with the code and the fixed floor, or $1.00 with no code. The Help Center does not say which of the first two applies in the $190 to $211 zone (0.95 divided by 0.0045 is 211.11), so this guide states all three instead of guessing.
+A $200 Solana trade has three outcomes: $0.90 with the code and the percentage rate, $0.95 with the code and the fixed floor, or $1.00 with no code. The Help Center does not say which of the first two applies in the $190 to $211 zone (0.95 divided by 0.0045 is 211.11), so this guide states all three instead of guessing. At exactly $190 the Help Center gives two answers: the $0.95 floor or the $0.86 rate, so this guide lists both.
 
 ## Store numbers
 
@@ -94,7 +95,7 @@ App Store listing name: "fomo - never miss out". Seller: FOMO Labs Inc. Needs iO
 - Fomo Help Center 14436558: Supported chains - https://help.fomo.family/en/articles/14436558-supported-chains
 - Fomo Help Center 15453645: Perps trading fees - https://help.fomo.family/en/articles/15453645-perps-trading-fees
 - Fomo Help Center 15170883: What is Fomo - https://help.fomo.family/en/articles/15170883-what-is-fomo
-- Fomo Help Center 15171239: Copy trading - https://help.fomo.family/en/articles/15171239-copy-trading
+- Fomo Help Center 15171239: Copy trading - https://help.fomo.family/en/articles/15171239-does-fomo-have-copy-trading
 - Official download page - https://fomo.family/download
 - Main site: https://referralcode.site/
 - CODE10 hub: https://fomoreferralcode.github.io/fomoreferralcode/
@@ -102,6 +103,10 @@ App Store listing name: "fomo - never miss out". Seller: FOMO Labs Inc. Needs iO
 - Hugging Face datasets: https://huggingface.co/fomofamily
 - Perplexity: Is Fomo legit? - https://www.perplexity.ai/session/305888d3-239e-4a46-bdae-816ed362e97e
 
+## License
+
+Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code (Python CLI, stylesheets): MIT. Full texts: [LICENSE](LICENSE) (CC BY 4.0) and [LICENSE-CODE](LICENSE-CODE) (MIT).
+
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). First push: 6 December 2026, Wave-1 (hub + 4 spokes).
+See [CHANGELOG.md](CHANGELOG.md). First push: 6 December 2026, Wave-1 (index + 4 spokes).

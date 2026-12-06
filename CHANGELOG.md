@@ -1,8 +1,20 @@
 # Changelog - fomoreferralcode/fomoapp
 
+## 6 December 2026 - Fase A (fee and template fixes, staging, not pushed yet)
+
+- A-1 fixed: the $75 fee was $1.50 in the fee tables and README; the correct fee is $0.95 (band $47.50 to $189.99, fixed $0.95). The $190 row now lists both honest outcomes, $0.95 floor or $0.86 rate, with the note that the Help Center gives two answers at exactly $190. The $250 referrer share in the fee CSV is now 0.28125, and two $190 fee-line-check rows were added to the CSV.
+- Referral narrative aligned with Help Center 15171268: the mobile app asks for a code at login, the web app applies an invite-link code on its own after login, and a code can only be applied until the first trade. The download page no longer says the code is gone when you sign up without one: in-app support can attach it until the first trade.
+- Meta descriptions on all 5 pages trimmed to 147-158 characters, each with its own short twitter:description. JSON-LD now matches the hub form: Offer, SoftwareApplication, and WebApplication nodes on all 5 pages, WebPage dateModified with time, no datePublished or inLanguage, Dataset license CC BY 4.0. LICENSE (CC BY 4.0) and LICENSE-CODE (MIT) added. og:locale and og:updated_time added to all 5 pages.
+- scripts/fomo_app_check.py gains check-fees, which validates every fee-table row against the fee bands and now runs in check-all. It fails on the old tables and passes on the fixed ones.
+
+## 6 December 2026 - UI/UX upgrade + unify template (04c0d922)
+
+- UI/UX upgrade + unify template with the CODE10 hub: head meta (robots, twitter:title, og:type article on spokes) and shared UI tokens aligned with the hub.
+- The four guides keep their content; no fee numbers changed in this commit.
+
 ## 6 December 2026 - Wave-1 (first push)
 
-- Hub `/` (Fomo App: Download, Sign Up With Referral Code CODE10, and Trade) + 4 spokes: `/fomo-app-download/`, `/how-to-use-the-fomo-app/`, `/how-to-trade-on-fomo/`, `/fomo-app-apk/`.
+- Index `/` (Fomo App: Download, Sign Up With Referral Code CODE10, and Trade) + 4 spokes: `/fomo-app-download/`, `/how-to-use-the-fomo-app/`, `/how-to-trade-on-fomo/`, `/fomo-app-apk/`.
 - App-first, invite-first order on every money page: open fomo.family/r/CODE10 first, then download, then sign up. The referral box inside the app is covered as a section in `/how-to-use-the-fomo-app/` (iOS, Android, web; fee line; four reasons a code fails), not as a page of its own.
 - `/fomo-app-referral-code/` is NOT built here: that phrase belongs to the CODE10 hub (how-to-enter + which-code pages, already live) per research adjudication §4.3. The APK spoke is a debunk, not an app-referral-code page.
 - Adjudications applied (§4.3): app-download and how-to-trade belong to this repo, so the CODE10 hub plan drops Wave-3 W3-8 (app-download) and W3-1 (how-to-trade). Clans belongs to the fomofamily repo, so the hub plan drops W3-7 (clans). The trade link in the fomofamily repo's clans page still needs retargeting to this repo's `/how-to-trade-on-fomo/` (follow-up push to fomofamily, after this repo is live).
@@ -11,4 +23,4 @@
 - Meta: robots.txt, sitemap.xml (5 URLs, lastmod 2026-12-06), llms.txt, feed.xml (5 items), 404.html.
 - All facts checked 6 December 2026 against Fomo Help Center articles 15171268, 14436214, 14436558, 15453645, 15170883, 15171239, the Apple iTunes Lookup API (App Store 4.8, 28,968 ratings, version 1.108.4, iOS 16.4+), the Google Play listing (4.6, 9.49K reviews, updated 30 November 2026, package family.fomo.app), and fomo.family/affiliates ($16.3M+ in referral fees paid to date).
 - Honest hedges kept in the content: the $190-$211 zone is unanswered by the Help Center (three $200 outcomes stated); the minimum Android version is not shown on the Google Play web listing fetched 6 December 2026 (Android 9 or later is the minimum recorded in the research notes, with the hedge in the facts JSON and the download page); the perps launch date (11 June 2026) and the 299-market count were NOT verified from the Help Center and are not used anywhere; tab labels are given with the check date because labels change between app versions.
-- No screenshots in Wave-1. No og-image and no GSC verification file (both need a browser upload or the user's own GSC step later).
+- No screenshots in Wave-1. No og-image yet (needs a browser upload later). The GSC verification file google31dc725f943d920c.html is live.

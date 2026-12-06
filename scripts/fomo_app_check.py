@@ -14,18 +14,22 @@ Modes:
   check-invite               Every money page carries fomo.family/r/CODE10 at least twice.
   check-claims               No discount claim above 10%, no perps referral-discount claim,
                              no "6 chains", no private Rewards numbers.
+  check-fees                 Every fee-table row in index.html, how-to-trade-on-fomo/index.html
+                             and README.md matches the fee bands; the $190-$211 zone must
+                             list both outcomes ($0.95 floor or percentage rate).
   check-all                  Runs check-200, check-facts, check-downloads, check-links,
-                             check-invite, check-claims.
+                             check-invite, check-claims, check-fees.
 """
 import csv
 import json
+import os
 import re
 import subprocess
 import sys
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(os.environ.get("FOMOAPP_ROOT") or Path(__file__).resolve().parent.parent)
 BASE_URL = "https://fomoreferralcode.github.io/fomoapp/"
 INVITE = "fomo.family/r/CODE10"
 PAGES = [
@@ -81,6 +85,10 @@ def cmd_fee(args):
     print(f"${amount:g} trade: ${fee(amount, code):.2f} {'with CODE10' if code else 'without a code'}")
     if code:
         print(f"${amount:g} trade: ${fee(amount, False):.2f} without a code")
+        if 190 <= amount <= 211:
+            print("Note: the $190 to $211 zone is unanswered by the Help Center: the $0.95 "
+                  "floor and the percentage rate both give an answer here, so the figure "
+                  "above is the percentage-rate outcome only.")
     return 0
 
 
@@ -268,6 +276,82 @@ def cmd_check_claims(_args):
     return 0 if ok else 1
 
 
+def _expected_fees(amount):
+    """(no-code fee, with-CODE10 fee) for a Solana lowest-fee-route trade.
+
+    Returns None for the with-code fee inside the $190-$211 zone, where the
+    Help Center gives two answers (the $0.95 floor or the percentage rate).
+    """
+    amt = Decimal(str(amount))
+    if amt < 5:
+        return (Decimal("0.10"), Decimal("0.10"))
+    if amt < Decimal("47.50"):
+        v = (amt * Decimal("0.02")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+        return (v, v)
+    if amt < 190:
+        return (Decimal("0.95"), Decimal("0.95"))
+    std = (amt * Decimal("0.005")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    if amt <= 211:
+        return (std, None)
+    code = (amt * Decimal("0.0045")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return (std, code)
+
+
+def _parse_fee_cells(cells):
+    """Fee-cell text ('$0.90 or $0.95', '0.10') -> list of Decimals."""
+    return [Decimal(x) for x in re.findall(r"([\d.]+)", " ".join(cells))]
+
+
+def cmd_check_fees(_args):
+    ok = True
+    total = 0
+    html_re = re.compile(
+        r'<tr><td>\$([\d,]+)</td><td class="num">([^<]*)</td><td class="num">([^<]*)</td>')
+    md_re = re.compile(
+        r'^\| \$([\d,]+) \| \$([^|]*) \| \$([^|]*) \|', re.M)
+    sources = [
+        (ROOT / "index.html", html_re),
+        (ROOT / "how-to-trade-on-fomo" / "index.html", html_re),
+        (ROOT / "README.md", md_re),
+    ]
+    for path, pattern in sources:
+        rel = path.relative_to(ROOT)
+        rows = pattern.findall(path.read_text())
+        if not rows:
+            print(f"FAIL: {rel}: no fee-table rows found")
+            ok = False
+            continue
+        for size_s, no_s, code_s in rows:
+            total += 1
+            amount = Decimal(size_s.replace(",", ""))
+            exp_no, exp_code = _expected_fees(amount)
+            got_no = _parse_fee_cells([no_s])
+            got_code = _parse_fee_cells([code_s])
+            label = f"{rel} ${amount:g}"
+            if got_no != [exp_no]:
+                print(f"FAIL: {label}: no-code fee is {got_no}, expect ${exp_no:.2f}")
+                ok = False
+                continue
+            if exp_code is None:
+                # $190-$211 zone: the cell must list both honest outcomes,
+                # the $0.95 floor and the percentage rate.
+                rate = (amount * Decimal("0.0045")).quantize(
+                    Decimal("0.01"), rounding=ROUND_HALF_UP)
+                if set(got_code) != {Decimal("0.95"), rate}:
+                    print(f"FAIL: {label}: with-CODE10 fee is {got_code}, expect both "
+                          f"$0.95 floor and ${rate:.2f} rate in the $190-$211 zone")
+                    ok = False
+                    continue
+            elif got_code != [exp_code]:
+                print(f"FAIL: {label}: with-CODE10 fee is {got_code}, expect ${exp_code:.2f}")
+                ok = False
+                continue
+            print(f"OK   {label}: no-code ${exp_no:.2f}, CODE10 "
+                  f"{'both zone outcomes' if exp_code is None else '$' + format(exp_code, '.2f')}")
+    print(f"check-fees: {total} rows, " + ("PASS" if ok else "FAIL"))
+    return 0 if ok else 1
+
+
 def cmd_check_all(_args):
     results = []
     for name, fn in (
@@ -277,6 +361,7 @@ def cmd_check_all(_args):
         ("check-links", cmd_check_links),
         ("check-invite", cmd_check_invite),
         ("check-claims", cmd_check_claims),
+        ("check-fees", cmd_check_fees),
     ):
         print(f"--- {name} ---")
         results.append((name, fn([])))
@@ -293,6 +378,7 @@ COMMANDS = {
     "check-links": cmd_check_links,
     "check-invite": cmd_check_invite,
     "check-claims": cmd_check_claims,
+    "check-fees": cmd_check_fees,
     "check-all": cmd_check_all,
 }
 
