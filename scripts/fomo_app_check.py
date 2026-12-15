@@ -198,8 +198,7 @@ def cmd_check_links(_args):
     ok = True
     for url in urls:
         # Self-links (this repo's own canonical URLs) are checked against the
-        # local staging tree: the repo is not live yet, so the live site 404s
-        # until the push + Pages activation. A wrong canonical path fails here.
+        # A wrong canonical path fails here, before it can mislead readers.
         if url.startswith(BASE_URL):
             rel = url[len(BASE_URL):]
             local = ROOT / rel if rel and not rel.endswith("/") else ROOT / rel / "index.html"

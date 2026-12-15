@@ -11,6 +11,10 @@ Live site: https://fomoreferralcode.github.io/fomoapp/
 
 Join: https://fomo.family/r/CODE10
 
+Fee and store facts checked 6 December 2026 against the Fomo Help Center and the store listings. This README was last updated on 16 December 2026.
+
+Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
+
 ## Contents
 
 - [Quick answers](#quick-answers)
@@ -31,7 +35,7 @@ Join: https://fomo.family/r/CODE10
 - **Is there an official APK?** No. Fomo has never published an official APK. On Android, the only official install is Google Play.
 - **Is there a desktop app?** No. On a computer, trade on the web app at fomo.family.
 - **Can a code be changed?** No. A referrer that is already recorded cannot be removed or changed to a different one (Help Center article 15171268).
-- **Does the code work on perps?** No referral discount on perps has been verified. Perps taker fees are about 0.095% per leg.
+- **Does the code work on perps?** No referral discount on perps has been verified for the person who signs up. Perps taker fees are about 0.095% per leg. Referral rewards also count perps activity for the referrer, at a rate Fomo has not published.
 - **Does Fomo have copy trading?** No. Fomo has a feed, a leaderboard, and clans, and you can follow traders. Copying trades is not a Fomo feature.
 - **How many chains does Fomo support?** Eight: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, and Elysium. One account, one cash balance, no bridging.
 - **Can I trade a Solana token from an X cashtag?** Yes, since 10 November 2026. Tap the cashtag, then Trade on fomo. Which countries and devices get the button has not been published.
@@ -96,7 +100,8 @@ App Store listing name: "fomo - never miss out". Seller: FOMO Labs Inc. Needs iO
 - Not a second referral hub. The phrase "fomo app referral code" belongs to the [CODE10 hub](https://fomoreferralcode.github.io/fomoreferralcode/) (how-to-enter and which-code pages). This repo is the app-first front door: download and use.
 - Not a review. This guide does not score the app, does not name tokens, gives no trading strategy, and promises no results.
 - Not affiliated with FOMO Labs, Inc. This is an independent open-source referral verification resource.
-- No screenshots. Wave-1 ships without app screenshots.
+- No screenshots. This guide describes the app in words and tables, without app screenshots.
+- Not financial advice. Fomo is a trading app; trading can lose money, and most traders in this market do.
 
 ## Sources
 
@@ -107,6 +112,7 @@ App Store listing name: "fomo - never miss out". Seller: FOMO Labs Inc. Needs iO
 - Fomo Help Center 15170883: What is Fomo - https://help.fomo.family/en/articles/15170883-what-is-fomo
 - Fomo Help Center 15171239: Copy trading - https://help.fomo.family/en/articles/15171239-does-fomo-have-copy-trading
 - Official download page - https://fomo.family/download
+- Start page: https://fomoreferralcode.github.io/
 - Main site: https://referralcode.site/
 - CODE10 hub: https://fomoreferralcode.github.io/fomoreferralcode/
 - Fomo Family guide: https://fomoreferralcode.github.io/fomofamily/
@@ -119,4 +125,4 @@ Site content and open data: [CC BY 4.0](https://creativecommons.org/licenses/by/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). First push: 6 December 2026, Wave-1 (index + 4 spokes).
+See [CHANGELOG.md](CHANGELOG.md). This guide was first published on 6 December 2026.
