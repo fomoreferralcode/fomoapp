@@ -3,17 +3,18 @@
 
 Modes:
   fee <amount> [--no-code]   Fee for a spot trade of <amount> USDC (default: with CODE10).
-  check-200                  The three $200 fee outcomes.
+  check-200                  The three $200 fee outcomes (ambiguous zone;
+                             the $250 preview, $1.13 vs $1.25, is decisive).
   check-facts                Every fact in data/fomo-app-facts-2026.json has source + checked date.
   check-downloads            data/fomo-app-download-checks-2026.csv has no APK row, seller is
                              FOMO Labs Inc., Android package is family.fomo.app, and iOS and
                              Android minimum versions are present.
-  check-links                Every outbound link to sibling repos, referralcode.site, HF,
+  check-links                Every outbound link to sibling repos, referralcode.site,
                              Perplexity, Spotify, fomo.family and help.fomo.family in the five
                              HTML pages resolves to HTTP 200 (live check via curl).
   check-invite               Every money page carries fomo.family/r/CODE10 at least twice.
   check-claims               No discount claim above 10%, no perps referral-discount claim,
-                             no "6 chains", no private Rewards numbers.
+                             no stale chain counts (correct count is 9), no private Rewards numbers.
   check-fees                 Every fee-table row in index.html, how-to-trade-on-fomo/index.html
                              and README.md matches the fee bands; the $190-$211 zone must
                              list both outcomes ($0.95 floor or percentage rate).
@@ -46,7 +47,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 LINK_DOMAINS = (
     "fomoreferralcode.github.io",
     "referralcode.site",
-    "huggingface.co",
+    "xzxmuserver.github.io",
     "www.perplexity.ai",
     "open.spotify.com",
     "fomo.family",
@@ -249,13 +250,16 @@ def cmd_check_claims(_args):
             if float(m.group(1)) > 10:
                 print(f"FAIL: {rel}: discount claim above 10%: {m.group(0)!r}")
                 ok = False
-        # No "6 chains" presented as fact (the correct count is 8).
+        # No stale chain count presented as fact (the correct count is 9).
         # A debunk sentence ("write 6 chains, and that number is wrong")
         # is allowed: it must carry a debunk marker in the same sentence.
         for sent in _sentences(text):
-            if re.search(r"\b6 chains\b|\bsix chains\b", sent, re.I):
-                if not re.search(r"\b(wrong|not|false|incorrect|never|mistake|error)\b", sent, re.I):
-                    print(f"FAIL: {rel}: '6 chains' claim (correct count is 8): {sent.strip()[:120]!r}")
+            # "the other eight chains" is correct: nine total minus Solana.
+            stale = [m for m in re.finditer(r"\b[678] chains\b|\b(?:six|seven|eight) chains\b", sent, re.I)
+                     if not sent[:m.start()].lower().endswith("other ")]
+            if stale:
+                if not re.search(r"\b(wrong|not|false|incorrect|never|mistake|error|short|stale)\b", sent, re.I):
+                    print(f"FAIL: {rel}: stale chain-count claim (correct count is 9): {sent.strip()[:120]!r}")
                     ok = False
         # No positive perps referral-discount claim. Denials ("no discount",
         # "does not change", "never") are allowed.
