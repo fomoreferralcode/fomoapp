@@ -11,13 +11,14 @@ Live site: https://fomoreferralcode.github.io/fomoapp/
 
 Join: https://fomo.family/r/CODE10
 
-Fee and store facts checked 6 December 2026 against the Fomo Help Center and the store listings. This README was last updated on 16 December 2026.
+Fee and store facts checked 6 December 2026 against the Fomo Help Center and the store listings. This README was last updated on 27 December 2026.
 
 Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Perps referral trades count only after the referrer holds USDC in their own perps account; earlier perps trades do not count, perps rewards are separate from the cash balance, and Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice.
 
 ## Contents
 
 - [Quick answers](#quick-answers)
+- [Fomo app referral code](#fomo-app-referral-code)
 - [Pages](#pages)
 - [The fee check](#the-fee-check)
 - [Store numbers](#store-numbers)
@@ -39,6 +40,14 @@ Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by refer
 - **Does Fomo have copy trading?** No. Fomo has a feed, a leaderboard, and clans, and you can follow traders. Copying trades is not a Fomo feature.
 - **How many chains does Fomo support?** Nine: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, and Ink. One account, one cash balance, no bridging.
 - **Can I trade a Solana token from an X cashtag?** Yes, since 10 November 2026. Tap the cashtag, then Trade on fomo. Which countries and devices get the button has not been published.
+
+## Fomo app referral code
+
+The Fomo app referral code to type at login is **CODE10**: 10% off the percentage spot fee, 0.50% down to 0.45% per trade, applied before your first trade. Open the invite first, install from the App Store or Google Play, then enter CODE10 when the app asks at login: [join with CODE10](https://fomo.family/r/CODE10).
+
+Prove it in the app before trading: preview a $250 trade and read the fee line. About **$1.13** means CODE10 is active; about **$1.25** means no code is recorded yet, so do not confirm. Inside the cheapest Solana flat band ($0.95 at $47.50 to $190) a code saves $0, and a tiny test trade still counts as your first trade and closes the window. Already signed up? **Account referrer: None** plus no first trade means CODE10 can still be added on the same account; None after trading means closed; a username means locked. Enter CODE10 before any Solana token-link signup on X, because that signup records the token link's referrer permanently. One code covers nine chains in one balance: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium and Ink. Cashback above 10% from another owner counts only IF paid. See the disclosure at the top of this README: 25% spot share, perps only after the referrer holds USDC in their own perps account, perps rate unpublished.
+
+Related: [exact-code discussion on Seedly](https://seedly.sg/posts/fomo-app-referral-code-2027-code10-type-it-at-app-login-before-your-first-trade/).
 
 ## Pages
 
